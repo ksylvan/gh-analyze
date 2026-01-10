@@ -1,0 +1,9 @@
+{
+	"ignorePaths": [
+		"pruning_candidates.json",
+		"pruning_candidates.md",
+		".env",
+		".gitignore"
+	],
+	"words": ["dotenv", "tablefmt", "venv"]
+}
